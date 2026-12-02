@@ -60,6 +60,21 @@ java PumpingSetup
 java PumpingSetupTest
 ```
 
+## Pumping Analysis Module
+
+This module generates all valid decompositions of the string based on the Pumping Lemma conditions:
+
+The module also constructs pumped strings using two pumping values:
+Pumping down: (j = 0)
+Pumping up: (j = 2)
+
+Use `PumpingAnalysis.getDecompositionList(w, p)` to generate valid decompositions , `PumpingAnalysis.pumpedString(x, y, z, j)` to construct pumped strings, `PumpingAnalysis.pumpDown( list, w)` to pump down and `PumpingAnalysis.pumpUp( list, w)` to pump up. Requires Java 11+.
+
+```sh
+javac PumpingAnalysis.java PumpingSetup.java
+java PumpingAnalysis
+```
+
 
 ## Role 4: Contradiction, Integration & Validation
 
